@@ -1,0 +1,3 @@
+MODNet (modelo/modnet.onnx): Apache-2.0, https://huggingface.co/Xenova/modnet
+onnxruntime-web 1.31.1 (lib/): MIT, https://github.com/microsoft/onnxruntime
+Poppins: SIL Open Font License 1.1, https://github.com/itfoundry/Poppins

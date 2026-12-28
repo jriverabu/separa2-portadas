@@ -1,0 +1,32 @@
+@font-face { font-family: Poppins; font-weight: 300; src: url(Poppins-Light.woff2) }
+@font-face { font-family: Poppins; font-weight: 500; src: url(Poppins-Medium.woff2) }
+@font-face { font-family: Poppins; font-weight: 600; src: url(Poppins-SemiBold.woff2) }
+@font-face { font-family: Poppins; font-weight: 900; src: url(Poppins-Black.woff2) }
+:root { --tinta: #3a1f3c; --suave: #75597a; --morado: #8a3f8d; --linea: #dcc6dd; color-scheme: light }
+* { box-sizing: border-box }
+body { margin: 0; font: 500 16px/1.5 Poppins, sans-serif; color: var(--tinta); background: #fff }
+main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(340px, 440px); min-height: 100dvh }
+.vista { position: sticky; top: 0; height: 100dvh; padding: 32px 16px 12px; display: flex; flex-direction: column; align-items: center; gap: 8px; background: linear-gradient(#fbbeb3, #c77ac9) }
+canvas { flex: 0 1 auto; min-height: 0; max-width: 100%; aspect-ratio: 9 / 16; height: calc(100% - 40px); border-radius: 12px; box-shadow: 0 18px 50px #3a1f3c55; touch-action: pan-y }
+canvas.movible { cursor: grab; touch-action: none } canvas.movible:active { cursor: grabbing }
+#estado { margin: 0; min-height: 24px; font-size: 14px; font-weight: 600; text-align: center }
+form { padding: 40px 36px; display: flex; flex-direction: column; gap: 22px; justify-content: center }
+h1 { margin: 0; font-weight: 900; font-size: 34px; line-height: 1.05; letter-spacing: -.03em }
+.campo { display: grid; gap: 6px } .campo > label:not(.subir) { font-weight: 600 }
+textarea, input[type=text] { width: 100%; font: inherit; color: inherit; padding: 11px 13px; border: 1.5px solid var(--linea); border-radius: 10px; background: #fff; resize: vertical }
+::placeholder { color: #8d7690 }
+small, .nota, .subir span { color: var(--suave); font-size: 13.5px } .nota { margin: 0 }
+.subir { display: grid; padding: 18px; border: 2px dashed var(--morado); border-radius: 12px; cursor: pointer; overflow-wrap: anywhere }
+.subir:hover, body.arrastrando .subir { background: #f9eff9 }
+#foto { position: absolute; opacity: 0; pointer-events: none }
+.check { display: flex; gap: 10px; align-items: center; cursor: pointer } .check input { width: 20px; height: 20px }
+input { accent-color: var(--morado) }
+:is(button, input, textarea):focus-visible, .campo:has(#foto:focus-visible) .subir { outline: 3px solid #c77ac9; outline-offset: 2px }
+#reiniciar { font: inherit; padding: 0; border: 0; background: none; color: var(--morado); text-decoration: underline; cursor: pointer }
+#descargar { font: inherit; font-weight: 600; font-size: 17px; padding: 14px; border: 0; border-radius: 12px; background: var(--morado); color: #fff; cursor: pointer }
+#descargar:hover:enabled { background: #70306f } #descargar:disabled { background: #e6dbe7; color: #75597a; cursor: default }
+@media (max-width: 800px) {
+  main { grid-template-columns: minmax(0, 1fr) }
+  .vista { position: static; height: auto; padding: 20px 16px 10px } canvas { height: auto; width: min(68vw, 320px) }
+  form { padding: 26px 20px 40px }
+}

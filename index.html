@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Portadas de reel · separa2</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+  <section class="vista" aria-label="Vista previa">
+    <canvas id="lienzo" width="1080" height="1920" role="img" aria-label="Portada en construcción"></canvas>
+    <p id="estado" role="status"></p>
+  </section>
+  <form id="form">
+    <h1>Portada de reel</h1>
+    <div class="campo">
+      <label class="subir" for="foto"><strong id="nombre">Elegir foto</strong><span>Vertical y de una sola persona. También puedes arrastrarla aquí.</span></label>
+      <input id="foto" type="file" accept="image/*">
+    </div>
+    <div class="campo">
+      <label for="titulo">Título</label>
+      <textarea id="titulo" rows="3" maxlength="90" placeholder="¿Cuándo dejé de ser yo?"></textarea>
+      <small>Las líneas se reparten solas. Usa Enter para cortarlas tú.</small>
+    </div>
+    <div class="campo">
+      <label for="sub">Línea fina (opcional)</label>
+      <input id="sub" type="text" maxlength="50" placeholder="No te sientas mal">
+    </div>
+    <label class="check"><input id="comillas" type="checkbox"> Comillas grandes</label>
+    <label class="check"><input id="aire" type="checkbox"> Separar líneas si chocan las tildes</label>
+    <div class="campo">
+      <label for="zoom">Tamaño de la persona</label>
+      <input id="zoom" type="range" min="0.7" max="1.6" step="0.01" value="1">
+      <small>Arrastra la imagen para moverla. <button type="button" id="reiniciar">Volver al encuadre automático</button></small>
+    </div>
+    <button id="descargar" type="submit" disabled>Descargar PNG</button>
+    <p class="nota">Las fotos se procesan en tu equipo y no se suben a internet.</p>
+  </form>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
