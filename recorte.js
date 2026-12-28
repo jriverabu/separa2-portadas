@@ -1,6 +1,6 @@
 // Recorte de la persona dentro del navegador con MODNet (Apache-2.0) y onnxruntime-web (MIT).
 // La foto nunca sale del equipo.
-import { lienzo } from "./componer.js";
+import { lienzo } from "./componer.js?v=2";
 let sesion;
 function abrirTrabajador() {
   const w = new Worker(new URL("./trabajador.js", import.meta.url), { type: "module" }), esperas = new Map(); let n = 0;

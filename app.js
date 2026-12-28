@@ -1,5 +1,5 @@
-import { componer, medirPersona, lienzo, W } from "./componer.js";
-import { mascara, soloLaMayor, recortar, cargarModelo } from "./recorte.js";
+import { componer, medirPersona, lienzo, W } from "./componer.js?v=2";
+import { mascara, soloLaMayor, recortar, cargarModelo } from "./recorte.js?v=2";
 const $ = id => document.getElementById(id), cv = $("lienzo");
 const o = { foto: null, recorte: null, persona: null, logo: null, zoom: 1, dx: 0, dy: 0 };
 let turno = 0, ocupado = false, pedido = 0;

@@ -1,6 +1,6 @@
 import { OPAC_A, COMILLAS } from "./datos.js";
 export const W = 1080, H = 1920;
-const NEGRA = 129.71, FINA = 96.96, COMILLA = 138.73, SALTO = 110, SALTO_FINA = 79.3, ANCHO_MAX = 951, TOPE = 610;
+const NEGRA = 129.71, FINA = 96.96, COMILLA = 138.73, SALTO = 110, SALTO_FINA = 79.3, ANCHO_MAX = 975, TOPE = 610;
 const OPAC_Y = [0, 20, 120, 220, 320, 420, 520, 620, 720, 820, 920, 1020, 1120, 1220, 1320, 1420, 1520, 1620, 1720, 1820, 1919];
 
 export const lienzo = (w, h) => Object.assign(document.createElement("canvas"), { width: w, height: h });
